@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>cat project</title>
+   <style>
+    .image-comtainer{
+        display:flex;
+        flex-direction: column;
+    }
+    .main-parent{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+        align-items: center;
+        background-color: #000;
+    }
+    .buble-style{
+        height: 200px;
+        width: 200px;
+    }
+</style> 
+</head>
+<body>
+     <div>
+        <div class="main-parent">
+
+            <div class="image-comtainer">
+                <image class="buble-style"id="bulbid" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnQgSOWLNp_J6RdZ5t-m0HsHDtLaiSFIZLqg&s"alt="bulb image">
+                  <image class="buble-style"id="catid" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2q93wjQR-_YdkCn6u4hn48ibZfVNcLFbV-rWUgzHXHq-WqiuG4MUHa3_2sVa5CQdOkjw&usqp=CAU"alt="cat image">
+                  </div>     
+
+
+
+                  
+            <div>
+                <button onclick="bulbon()"style="background-color:red;color:white;padding:10px;border-radius:20px;">bulbon</button>
+                <button onclick="bulboff()"style="background-color:rgb(2,83,16);color:white;padding:10px;border-radius:20px;">bulboff</button>
+            </div>
+
+            <script>
+                let bulbimage=document.getElementById("bulbid");
+                console.log("bulbimage");
+
+                let catimage=document.getElementById("catid");
+                console.log("catimage");
+
+                function bulbon(){
+                    console.log("bulbon");
+                    bulbimage.src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnQgSOWLNp_J6RdZ5t-m0HsHDtLaiSFIZLqg&s";
+                     catimage.src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2q93wjQR-_YdkCn6u4hn48ibZfVNcLFbV-rWUgzHXHq-WqiuG4MUHa3_2sVa5CQdOkjw&usqp=CAU";
+                }
+
+
+                function bulboff(){
+                    console.log("bulboff");
+                    bulbimage.src="https://t3.ftcdn.net/jpg/05/19/52/40/360_F_519524000_VS7Wr6tnwZKGkW1lML9kMHq5B82VBR6Q.jpg";
+                    catimage.src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbbivgCacmOJDqmW1yUlpGvodGu47bSBz1Mg&s";
+                }
+
+            </script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+.img-style{
+    height:300px;
+    width: 190px;
+}
+
+
+
+.text-style{
+    display: flex;
+    flex-direction: row;
+     align-items: center;
+    background-color: aquamarine;
+    height: 15vh;
+    justify-content: center;
+    
+}
+.Welcome{
+    background-image:cover ;
+    height: fit-content;
+    
+}
+.Main-box{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+   align-items: center;
+   
+}
+
+
+.box1{
+     border: 2px solid black;
+    height: 300px;
+    width: 190px;
+    border-radius: 10px 10px 10px 10px;
+    justify-content: space-between;
+    margin:10px;
+     box-shadow: 20px 20px 20px#020101;
+     
+}
+.boxhover{
+     box-shadow: 20px 20px 20px#020101;
+}
+.image{
+    height: 270px;
+    width: 190px;
+}
+
+    
+.card{
+    color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box2{
+     
+      border: 2px solid black;
+    height: 300px;
+    width: 190px;
+    border-radius: 10px 10px 10px 10px;
+      justify-content: space-between;
+    margin:10px;
+   
+}
+.box3{
+      border: 2px solid black;
+    height: 300px;
+    width: 200px;
+    border-radius: 10px 10px 10px 10px;
+ justify-content: space-between;
+    margin:10px;
+}
+
+.cold{
+     display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+   align-items: center;
+    }
+    .coldhover{
+        box-shadow: 20px 20px 20px#020101; 
+    }
+
+.box4{
+     border: 2px solid black;
+    height: 300px;
+    width: 210px;
+    border-radius: 10px 10px 10px 10px;
+    justify-content: space-between;
+    margin:10px; 
+    box-shadow: 20px 20px 20px #020101;
+}
+
+
+.box5{
+     border: 2px solid black;
+    height: 300px;
+    width: 210px;
+    border-radius: 10px 10px 10px 10px;
+     justify-content: space-between;
+    margin:10px;
+    box-shadow: 20px 20px 20px#020101;
+}
+
+
+.box6{
+     border: 2px solid black;
+    height: 300px;
+    width: 210px;
+    border-radius: 10px 10px 10px 10px;
+      justify-content: space-between;
+    margin:10px;
+    box-shadow: 20px 20px 20px#020101;
+}
+
+.Login-style{
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzTO1Rzr9mXFIzfHDUQXw7Q3CIyyDR1NYQKg&s");
+    background-size: cover;
+    height: 100vh;
+    text-align: center;
+    margin-top: 30px;
+    color: burlywood;
+    display: flex;
+    flex-direction: column;
+}
